@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+logs/
+data/*.db
+models/*.joblib
+.ipynb_checkpoints/
+.DS_Store
