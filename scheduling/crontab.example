@@ -1,0 +1,7 @@
+# Batch prediction every 5 minutes (Linux / macOS).
+# Install:   crontab -e   and paste the line below (replace the path!)
+# Check:     crontab -l
+# Logs:      logs/cron.log and logs/batch_predict.log
+#
+# m    h  dom mon dow  command
+*/5    *  *   *   *    /bin/bash /ABSOLUTE/PATH/TO/batch-prediction-pipeline/scheduling/run_batch.sh
